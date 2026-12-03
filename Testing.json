@@ -2,7 +2,7 @@
   "versionCode": 20261204,
   "versionName": "2026.12.04",
   "showDialog": true,
-  "forceUpdate": true,
+  "forceUpdate": false,
   "delayMinutes": 120,
   "changelog": {
     "en": "New and exclusive additions\nImprovements in performance and stability\nCorrections for known errors\nA smoother and faster experience",
