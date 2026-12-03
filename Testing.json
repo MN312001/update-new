@@ -1,53 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.5",
+  "versionCode": 20261204,
+  "versionName": "2026.12.04",
   "showDialog": true,
   "forceUpdate": false,
   "delayMinutes": 120,
-
-  "changelogTitle": {
-    "en": "Update MN-TikTok New",
-    "ar": "تحديث ام ان تيك توك جديد"
-  },
-
-  "expirationText": {
-    "en": "Your current version {version} old!",
-    "ar": "إصدارك الحالي {version} قديم!"
-  },
-
-  "whatsNewTitle": {
-    "en": "What's New",
-    "ar": "ما الجديد"
-  },
-
   "changelog": {
-    "en": "New and exclusive additions \n Improvements in performance and stability \n Corrections for known errors \n A smoother and faster experience",
-    "ar": "اضافات جديدة و حصرية \n تحسينات في الاداء والاستقرار \n اصلاحات للاخطاء المعروفة \n تجربة اكثر سلاسة و سرعة"
-    },
-
-  "patchedBy": {
-    "en": "Modded by Mohammad Ismail 🇸🇾",
-    "ar": "تم التعديل بواسطة محمد اسماعيل 🇸🇾"
+    "en": "New and exclusive additions\nImprovements in performance and stability\nCorrections for known errors\nA smoother and faster experience",
+    "ar": "إضافات جديدة وحصرية\nتحسينات في الأداء والاستقرار\nإصلاحات للأخطاء المعروفة\nتجربة أكثر سلاسة وسرعة"
   },
-
-  "updateButtonText": {
-    "en": "Update Now",
-    "ar": "تحديث الآن"
-  },
-
-  "laterButtonText": {
-    "en": "Later",
-    "ar": "لاحقا"
-  },
-  "updateLoadingText": {
-    "ar": "جاري التحديث، يرجى الانتظار...",
-    "en": "Updating, please wait..."
-  },
-
-  "laterDelayText": {
-    "ar": "تم تأجيل التحديث لمدة {minutes} دقائق",
-    "en": "Update paused for {minutes} minutes"
-  },
-
   "updateUrl": "https://shortxlinks.com/TikTok"
 }
