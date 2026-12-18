@@ -1,9 +1,9 @@
 {
-  "mntgram_vip": false,
+  "mntgram_vip": true,
   "users": [
     {
       "uuid": "MN-KJDA-SXE4-1RF8-J5AB-R657",
-      "status": true,
+      "status": false,
       "expiry": "2027-12-30",
       "user": "MN312001"
     },
