@@ -35,7 +35,7 @@
           "expiry": "2027-12-31"
         },
         "mninstagram": {
-          "status": true,
+          "status": false,
           "expiry": "2027-08-15"
         }
       }
