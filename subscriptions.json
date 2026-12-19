@@ -2,7 +2,7 @@
   "apps": {
     "mntgram": true,
     "mninstagram": false,
-    "mntiktok": true,
+    "mntiktok": false,
     "mnfacebook": false,
     "mnmessenger": false,
     "mncapcut": false
