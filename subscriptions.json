@@ -19,6 +19,10 @@
         "mntiktok": {
           "status": true,
           "expiry": "2027-05-11"
+        },
+        "mncapcut": {
+          "status": true,
+          "expiry": "2027-01-17"
         }
       }
     },
