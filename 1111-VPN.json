@@ -1,12 +1,14 @@
 {
-  "showDialog": true,
-  "versionCode": 5703,
   "versionName": "6.38.11",
+  "showDialog": true,
   "forceUpdate": true,
+  "versionCode": 5703,
+  "updateUrl": "https:\/\/shortxlinks.in\/1111-VPN",
+  "changelog": {
+    "en": "☰ Changes in the application: ↓\n\n1- Some problems have been fixed.\n\n2- Improved smoothness and performance.\n\n3- Upload to the latest version in the store.\n\n🔗 Follow Telegram channel to get more of Apps: @APK_MN312001.\n\n→ Thank you for using our modification ❤️."
+  },
   "changelogTitle": "Update Available 6.38.11",
-  "changelog": "\n☰ Changes in the application: ↓\n\n1- Some problems have been fixed.\n\n2- Improved smoothness and performance.\n\n3- Upload to the latest version in the store.\n\n🔗 Follow Telegram channel to get more of Apps: @APK_MN312001.\n\n→ Thank you for using our modification ❤️.",
   "patchedBy": "Patched By Ismail Mods",
   "updateButtonText": "Update Now",
-  "laterButtonText": "Later",
-  "updateUrl": "https://shortxlinks.in/1111-VPN"
+  "laterButtonText": "Later"
 }
