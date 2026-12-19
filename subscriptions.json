@@ -53,20 +53,6 @@
           "expiry": "2027-06-20"
         }
       }
-    },
-    {
-      "uuid": "MN-7A2M-4CX9-8T5F-R3K6-WQ1N",
-      "user": "Ali",
-      "subscriptions": {
-        "mnmessenger": {
-          "status": true,
-          "expiry": "2027-09-10"
-        },
-        "mncapcut": {
-          "status": true,
-          "expiry": "2027-12-25"
-        }
-      }
     }
   ]
 }
