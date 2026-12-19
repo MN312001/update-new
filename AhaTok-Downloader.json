@@ -1,12 +1,12 @@
 {
-  "showDialog": true,
-  "versionCode": 245,
   "versionName": "3.6.0",
+  "showDialog": false,
   "forceUpdate": false,
-  "changelogTitle": "Update AhaTok-Downloader 3.6.0",
+  "versionCode": 245,
+  "updateUrl": "https:\/\/shortxlinks.in\/AhaTok-Downloader",
   "changelog": "➜ Patch base update 28-03-2026.\n➜ Please update to continue working❤️.",
+  "changelogTitle": "Update AhaTok-Downloader 3.6.0",
   "patchedBy": "Patched By Ismail Mods - Telegram: @APK_MN312001",
   "updateButtonText": "Update Now",
-  "laterButtonText": "Later",
-  "updateUrl": "https://shortxlinks.in/AhaTok-Downloader"
+  "laterButtonText": "Later"
 }
