@@ -1,5 +1,7 @@
 {
-  "apps": {},
+  "apps": {
+    "mntgram": true
+  },
   "users": [
     {
       "uuid": "MN-P655-8WKQ-6HPR-AC6D-XPK9",
