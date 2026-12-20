@@ -1,8 +1,8 @@
 {
   "versionName": "2025.50.04",
+  "versionCode": 2215,
   "showDialog": true,
   "forceUpdate": true,
-  "versionCode": 2215,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/Photoroom",
   "changelog": {
