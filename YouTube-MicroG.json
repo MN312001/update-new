@@ -1,8 +1,8 @@
 {
   "versionName": "MN-2026.05.15",
+  "versionCode": 20260515,
   "showDialog": true,
   "forceUpdate": true,
-  "versionCode": 20260515,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/YouTube-MicroG",
   "changelog": {
