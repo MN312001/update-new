@@ -51,6 +51,10 @@
         "mnfacebook": {
           "status": false,
           "expiry": "2027-06-20"
+        },
+        "mncapcut": {
+          "status": true,
+          "expiry": "2027-12-22"
         }
       }
     }
