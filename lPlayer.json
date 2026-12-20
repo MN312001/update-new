@@ -1,8 +1,8 @@
 {
   "versionName": "2.4.0",
+  "versionCode": 44,
   "showDialog": true,
   "forceUpdate": true,
-  "versionCode": 44,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/lPlayer",
   "changelog": {
