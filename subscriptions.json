@@ -4,12 +4,5 @@
     "mncapcut": true,
     "mninstagram": true
   },
-  "users": [
-    {
-      "uuid": "MN-KJDA-SXE4-1RF8-J5AB-R657",
-      "code": "MN-XB8P-TRR3-97VP-VSFJ-DHJ4",
-      "user": "MN312001",
-      "subscriptions": {}
-    }
-  ]
+  "users": []
 }
