@@ -6,7 +6,12 @@
     {
       "uuid": "MN-6GR1-BZR0-B787-THK2-C2H2",
       "code": "MN-6Z21-CPS9-GSHA-WBZC-PQ34",
-      "subscriptions": {}
+      "subscriptions": {
+        "mntgram": {
+          "status": true,
+          "expiry": "2027-01-01"
+        }
+      }
     }
   ]
 }
