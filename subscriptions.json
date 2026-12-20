@@ -10,32 +10,7 @@
   "users": [
     {
       "uuid": "MN-KJDA-SXE4-1RF8-J5AB-R657",
-      "subscriptions": {
-        "mntgram": {
-          "status": true,
-          "expiry": "2027-01-12"
-        },
-        "mntiktok": {
-          "status": true,
-          "expiry": "2027-01-12"
-        },
-        "mncapcut": {
-          "status": true,
-          "expiry": "2027-01-12"
-        },
-        "mnfacebook": {
-          "status": true,
-          "expiry": "2027-01-12"
-        },
-        "mninstagram": {
-          "status": true,
-          "expiry": "2027-01-12"
-        },
-        "mnmessenger": {
-          "status": true,
-          "expiry": "2027-01-12"
-        }
-      },
+      "subscriptions": {},
       "code": "MN-R87H-CF1N-KDC5-4W09-0HP9",
       "user": "MN312001"
     }
