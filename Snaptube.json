@@ -1,12 +1,12 @@
 {
-  "showDialog": true,
-  "versionCode": 75750310,
   "versionName": "7.57.0.75750310",
+  "showDialog": true,
   "forceUpdate": false,
-  "changelogTitle": "Update SnapTube Pro 7.57.0",
-  "changelog": "➜ Patch base update 11-04-2026.\n➜ Please update to continue working❤️.",
-  "patchedBy": "Patched By Ismail Mods - Telegram: @APK_MN312001",
-  "updateButtonText": "Update Now",
-  "laterButtonText": "Later",
-  "updateUrl": "https://shortxlinks.in/SnapTube"
+  "versionCode": 75750310,
+  "delayMinutes": 120,
+  "updateUrl": "https://shortxlinks.in/SnapTube",
+  "changelog": {
+    "en": "New and exclusive additions \n Improvements in performance and stability \n Corrections for known errors \n A smoother and faster experience",
+    "ar": "اضافات جديدة و حصرية \n تحسينات في الاداء والاستقرار \n اصلاحات للاخطاء المعروفة \n تجربة اكثر سلاسة و سرعة"
+  }
 }
