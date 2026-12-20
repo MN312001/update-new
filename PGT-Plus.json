@@ -1,8 +1,8 @@
 {
   "versionName": "0.25.6",
+  "versionCode": 293,
   "showDialog": true,
   "forceUpdate": true,
-  "versionCode": 293,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/PGT-Plus",
   "changelog": {
