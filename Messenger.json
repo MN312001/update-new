@@ -1,8 +1,8 @@
 {
   "versionName": "2.15",
+  "versionCode": 2,
   "showDialog": true,
   "forceUpdate": true,
-  "versionCode": 2,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.com/Messenger",
   "changelog": {
