@@ -1,8 +1,8 @@
 {
   "versionName": "2026.01.15",
+  "versionCode": 266,
   "showDialog": true,
   "forceUpdate": true,
-  "versionCode": 266,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/ORG2",
   "changelog": {
