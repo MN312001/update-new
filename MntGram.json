@@ -1,0 +1,12 @@
+{
+  "versionName": "2026.12.21",
+  "versionCode": 20261221,
+  "showDialog": true,
+  "forceUpdate": false,
+  "delayMinutes": 120,
+  "updateUrl": "https:\/\/shortxlinks.com\/MntGram",
+  "changelog": {
+    "ar": "إضافات جديدة وحصرية\nتحسينات في الأداء والاستقرار\nإصلاحات للأخطاء المعروفة\nتجربة أكثر سلاسة وسرعة",
+    "en": "New and exclusive features\nPerformance and stability improvements\nFixes for known issues\nA smoother and faster experience"
+  }
+}
