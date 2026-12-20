@@ -3,10 +3,10 @@
   "showDialog": false,
   "forceUpdate": false,
   "versionCode": 245,
-  "updateUrl": "https:\/\/shortxlinks.in\/AhaTok-Downloader",
-  "changelog": "➜ Patch base update 28-03-2026.\n➜ Please update to continue working❤️.",
-  "changelogTitle": "Update AhaTok-Downloader 3.6.0",
-  "patchedBy": "Patched By Ismail Mods - Telegram: @APK_MN312001",
-  "updateButtonText": "Update Now",
-  "laterButtonText": "Later"
+  "delayMinutes": 120,
+  "updateUrl": "https://shortxlinks.in/AhaTok-Downloader",
+  "changelog": {
+    "en": "New and exclusive additions \n Improvements in performance and stability \n Corrections for known errors \n A smoother and faster experience",
+    "ar": "اضافات جديدة و حصرية \n تحسينات في الاداء والاستقرار \n اصلاحات للاخطاء المعروفة \n تجربة اكثر سلاسة و سرعة"
+  }
 }
