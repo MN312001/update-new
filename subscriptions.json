@@ -1,8 +1,7 @@
 {
   "apps": {
     "mnfacebook": true,
-    "mncapcut": true,
-    "mninstagram": true
+    "mncapcut": true
   },
   "users": []
 }
