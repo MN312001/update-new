@@ -1,12 +1,12 @@
 {
-  "showDialog": true,
-  "versionCode": 200018,
   "versionName": "2.8",
+  "showDialog": true,
   "forceUpdate": true,
-  "changelogTitle": "Update Genral-Smart 2.8",
-  "changelog": "➜ Latest version and complete fix.\n➜ Please update to continue working❤️.",
-  "patchedBy": "Patched By Ismail Mods - Telegram: @APK_MN312001",
-  "updateButtonText": "Update Now",
-  "laterButtonText": "Later",
-  "updateUrl": "https://shortxlinks.in/Genral-TV-Pro"
+  "versionCode": 200018,
+  "delayMinutes": 120,
+  "updateUrl": "https://shortxlinks.in/Genral-TV-Pro",
+  "changelog": {
+    "en": "New and exclusive additions \n Improvements in performance and stability \n Corrections for known errors \n A smoother and faster experience",
+    "ar": "اضافات جديدة و حصرية \n تحسينات في الاداء والاستقرار \n اصلاحات للاخطاء المعروفة \n تجربة اكثر سلاسة و سرعة"
+  }
 }
