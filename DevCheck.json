@@ -1,12 +1,12 @@
 {
-  "showDialog": true,
-  "versionCode": 628,
   "versionName": "6.28",
+  "showDialog": true,
   "forceUpdate": true,
-  "changelogTitle": "Update DevCheck 6.28",
-  "changelog": "➜ Latest version of the Google Play Store.\n➜ Please update to continue working❤️.",
-  "patchedBy": "Patched By Ismail Mods - Telegram: @APK_MN312001",
-  "updateButtonText": "Update Now",
-  "laterButtonText": "Later",
-  "updateUrl": "https://shortxlinks.in/DevCheck"
+  "versionCode": 628,
+  "delayMinutes": 120,
+  "updateUrl": "https://shortxlinks.in/DevCheck",
+  "changelog": {
+    "en": "New and exclusive additions \n Improvements in performance and stability \n Corrections for known errors \n A smoother and faster experience",
+    "ar": "اضافات جديدة و حصرية \n تحسينات في الاداء والاستقرار \n اصلاحات للاخطاء المعروفة \n تجربة اكثر سلاسة و سرعة"
+  }
 }
