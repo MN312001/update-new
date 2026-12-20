@@ -53,7 +53,7 @@
           "expiry": "2027-06-20"
         },
         "mncapcut": {
-          "status": true,
+          "status": false,
           "expiry": "2027-12-22"
         }
       }
