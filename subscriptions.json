@@ -25,20 +25,6 @@
           "expiry": "2027-01-17"
         }
       }
-    },
-    {
-      "uuid": "MN-B46T-8C2Y-7J5K-3D9W-P6FN",
-      "user": "Abdo",
-      "subscriptions": {
-        "mntgram": {
-          "status": false,
-          "expiry": "2027-12-31"
-        },
-        "mninstagram": {
-          "status": false,
-          "expiry": "2027-08-15"
-        }
-      }
     }
   ]
 }
