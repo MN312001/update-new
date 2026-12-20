@@ -1,8 +1,8 @@
 {
   "versionName": "6.4.6",
+  "versionCode": 456,
   "showDialog": true,
   "forceUpdate": true,
-  "versionCode": 456,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/BBVPN",
   "changelog": {
