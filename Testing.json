@@ -1,12 +1,12 @@
 {
-  "versionCode": 20261220,
   "versionName": "2026.12.20",
   "showDialog": true,
   "forceUpdate": false,
+  "versionCode": 20261220,
   "delayMinutes": 120,
+  "updateUrl": "https://shortxlinks.com/TikTok",
   "changelog": {
-    "en": "New and exclusive additions\nImprovements in performance and stability\nCorrections for known errors\nA smoother and faster experience",
-    "ar": "إضافات جديدة وحصرية\nتحسينات في الأداء والاستقرار\nإصلاحات للأخطاء المعروفة\nتجربة أكثر سلاسة وسرعة"
-  },
-  "updateUrl": "https://shortxlinks.com/TikTok"
+    "en": "New and exclusive additions \n Improvements in performance and stability \n Corrections for known errors \n A smoother and faster experience",
+    "ar": "اضافات جديدة و حصرية \n تحسينات في الاداء والاستقرار \n اصلاحات للاخطاء المعروفة \n تجربة اكثر سلاسة و سرعة"
+  }
 }
