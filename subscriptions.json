@@ -12,16 +12,28 @@
       "uuid": "MN-KJDA-SXE4-1RF8-J5AB-R657",
       "subscriptions": {
         "mntgram": {
-          "status": false,
-          "expiry": "2027-12-30"
+          "status": true,
+          "expiry": "2027-01-12"
         },
         "mntiktok": {
-          "status": false,
-          "expiry": "2027-05-11"
+          "status": true,
+          "expiry": "2027-01-12"
         },
         "mncapcut": {
-          "status": false,
-          "expiry": "2027-01-17"
+          "status": true,
+          "expiry": "2027-01-12"
+        },
+        "mnfacebook": {
+          "status": true,
+          "expiry": "2027-01-12"
+        },
+        "mninstagram": {
+          "status": true,
+          "expiry": "2027-01-12"
+        },
+        "mnmessenger": {
+          "status": true,
+          "expiry": "2027-01-12"
         }
       },
       "code": "MN-R87H-CF1N-KDC5-4W09-0HP9",
