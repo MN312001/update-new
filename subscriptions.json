@@ -1,4 +1,10 @@
 {
   "apps": {},
-  "users": []
+  "users": [
+    {
+      "uuid": "MN-P655-8WKQ-6HPR-AC6D-XPK9",
+      "code": "MN-3YQ2-MKKR-EGND-0NEW-TY62",
+      "subscriptions": {}
+    }
+  ]
 }
