@@ -1,8 +1,8 @@
 {
   "versionName": "3.1.4",
+  "versionCode": 30104000,
   "showDialog": true,
   "forceUpdate": false,
-  "versionCode": 30104000,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/VMOS-Pro",
   "changelog": {
