@@ -1,8 +1,8 @@
 {
   "versionName": "3.1",
+  "versionCode": 3,
   "showDialog": false,
   "forceUpdate": false,
-  "versionCode": 3,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.com/MN-Gram",
   "changelog": {
