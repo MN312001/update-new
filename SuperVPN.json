@@ -1,8 +1,8 @@
 {
   "versionName": "3.1.2",
+  "versionCode": 142,
   "showDialog": true,
   "forceUpdate": true,
-  "versionCode": 142,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/SuperVPN",
   "changelog": {
