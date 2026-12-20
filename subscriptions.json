@@ -2,7 +2,8 @@
   "apps": {
     "mntgram": true,
     "mnfacebook": true,
-    "mncapcut": true
+    "mncapcut": true,
+    "mninstagram": true
   },
   "users": [
     {
