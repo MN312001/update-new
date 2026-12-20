@@ -45,11 +45,11 @@
       "user": "Ahmed",
       "subscriptions": {
         "mntiktok": {
-          "status": true,
+          "status": false,
           "expiry": "2027-10-15"
         },
         "mnfacebook": {
-          "status": true,
+          "status": false,
           "expiry": "2027-06-20"
         }
       }
