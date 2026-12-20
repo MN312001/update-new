@@ -1,8 +1,8 @@
 {
   "versionName": "0.1.8.3",
+  "versionCode": 132,
   "showDialog": true,
   "forceUpdate": true,
-  "versionCode": 132,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/GreenTuber",
   "changelog": {
