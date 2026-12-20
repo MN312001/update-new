@@ -1,6 +1,6 @@
 {
   "apps": {
-    "mntgram": true,
+    "mntgram": false,
     "mninstagram": false,
     "mntiktok": false,
     "mnfacebook": false,
