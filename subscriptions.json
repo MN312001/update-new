@@ -1,7 +1,6 @@
 {
   "apps": {
-    "mntgram": true,
-    "mncapcut": true
+    "mntgram": true
   },
   "users": [
     {
