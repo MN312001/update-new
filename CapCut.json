@@ -1,8 +1,8 @@
 {
   "versionName": "1.0",
+  "versionCode": 1,
   "showDialog": true,
   "forceUpdate": true,
-  "versionCode": 1,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/CapCut",
   "changelog": {
