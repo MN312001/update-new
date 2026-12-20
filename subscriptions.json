@@ -39,24 +39,6 @@
           "expiry": "2027-08-15"
         }
       }
-    },
-    {
-      "uuid": "MN-R92H-5V8Q-2M4G-6Z7S-A3KC",
-      "user": "Ahmed",
-      "subscriptions": {
-        "mntiktok": {
-          "status": false,
-          "expiry": "2027-10-15"
-        },
-        "mnfacebook": {
-          "status": false,
-          "expiry": "2027-06-20"
-        },
-        "mncapcut": {
-          "status": false,
-          "expiry": "2027-12-22"
-        }
-      }
     }
   ]
 }
