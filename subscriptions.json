@@ -1,4 +1,6 @@
 {
-  "apps": {},
+  "apps": {
+    "mntgram": true
+  },
   "users": []
 }
