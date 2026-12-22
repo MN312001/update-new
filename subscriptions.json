@@ -3,7 +3,13 @@
   "users": [
     {
       "uuid": "MN-TH81-B596-JXRH-6S5A-J3DS",
-      "subscriptions": {}
+      "user": "ameenm81",
+      "subscriptions": {
+        "mntgram": {
+          "status": true,
+          "expiry": "2027-02-01"
+        }
+      }
     }
   ]
 }
