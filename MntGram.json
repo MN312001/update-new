@@ -1,9 +1,9 @@
 {
-  "versionName": "2026.12.22",
-  "versionCode": 20261222,
+  "versionName": "2026.12.23",
+  "versionCode": 20261223,
   "showDialog": true,
   "forceUpdate": false,
-  "delayMinutes": 120,
+  "delayMinutes": 60,
   "updateUrl": "https:\/\/shortxlinks.com\/MntGram",
   "changelog": {
     "ar": "تم اصلاح خطأ رصد النشاط التقريبي\nإضافات جديدة وحصرية\nتحسينات في الأداء والاستقرار\nإصلاحات للأخطاء المعروفة\nتجربة أكثر سلاسة وسرعة",
