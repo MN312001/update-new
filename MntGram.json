@@ -6,7 +6,7 @@
   "delayMinutes": 120,
   "updateUrl": "https:\/\/shortxlinks.com\/MntGram",
   "changelog": {
-    "ar": "إضافات جديدة وحصرية\nتحسينات في الأداء والاستقرار\nإصلاحات للأخطاء المعروفة\nتجربة أكثر سلاسة وسرعة",
-    "en": "New and exclusive features\nPerformance and stability improvements\nFixes for known issues\nA smoother and faster experience"
+    "ar": "تم اصلاح خطأ رصد النشاط التقريبي\nإضافات جديدة وحصرية\nتحسينات في الأداء والاستقرار\nإصلاحات للأخطاء المعروفة\nتجربة أكثر سلاسة وسرعة",
+    "en": "Fixed an approximate activity detection error\nNew and exclusive features\nPerformance and stability improvements\nBug fixes\nA smoother and faster experience "
   }
 }
