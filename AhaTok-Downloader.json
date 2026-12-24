@@ -1,7 +1,7 @@
 {
   "versionName": "3.6.0",
   "versionCode": 245,
-  "showDialog": false,
+  "showDialog": true,
   "forceUpdate": false,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.in/AhaTok-Downloader",
