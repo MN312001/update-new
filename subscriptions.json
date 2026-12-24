@@ -13,7 +13,13 @@
     },
     {
       "uuid": "MN-WQ8T-PMY8-XY53-NRHB-P59R",
-      "subscriptions": {}
+      "user": "Al_r33m3",
+      "subscriptions": {
+        "mntgram": {
+          "status": true,
+          "expiry": "2027-03-01"
+        }
+      }
     }
   ]
 }
