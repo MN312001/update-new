@@ -2,9 +2,9 @@
   "versionName": "6.38.11",
   "versionCode": 5703,
   "showDialog": true,
-  "forceUpdate": false,
+  "forceUpdate": true,
   "delayMinutes": 120,
-  "updateUrl": "https:\/\/shortxlinks.in\/1111-VPN",
+  "updateUrl": "https://shortxlinks.in/1111-VPN",
   "changelog": {
     "en": "New and exclusive additions \n Improvements in performance and stability \n Corrections for known errors \n A smoother and faster experience",
     "ar": "اضافات جديدة و حصرية \n تحسينات في الاداء والاستقرار \n اصلاحات للاخطاء المعروفة \n تجربة اكثر سلاسة و سرعة"
