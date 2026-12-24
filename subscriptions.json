@@ -1,5 +1,7 @@
 {
-  "apps": {},
+  "apps": {
+    "mncapcut": true
+  },
   "users": [
     {
       "uuid": "MN-TH81-B596-JXRH-6S5A-J3DS",
