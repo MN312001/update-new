@@ -2,7 +2,7 @@
   "versionName": "2026.12.24",
   "versionCode": 20261224,
   "showDialog": true,
-  "forceUpdate": false,
+  "forceUpdate": true,
   "delayMinutes": 180,
   "updateUrl": "https://shortxlinks.com/MntGram",
   "changelog": {
