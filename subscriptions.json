@@ -25,7 +25,13 @@
     },
     {
       "uuid": "MN-1KKG-6DAT-SQYW-PMQP-ZCS8",
-      "subscriptions": {}
+      "user": "maztermod",
+      "subscriptions": {
+        "mntgram": {
+          "status": true,
+          "expiry": "2028-01-01"
+        }
+      }
     }
   ]
 }
