@@ -30,6 +30,10 @@
         "mntgram": {
           "status": true,
           "expiry": "2028-01-01"
+        },
+        "mncapcut": {
+          "status": true,
+          "expiry": "2028-01-01"
         }
       }
     }
