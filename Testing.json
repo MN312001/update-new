@@ -2,7 +2,7 @@
   "versionName": "2026.12.20",
   "versionCode": 20261220,
   "showDialog": true,
-  "forceUpdate": true,
+  "forceUpdate": false,
   "delayMinutes": 120,
   "updateUrl": "https://shortxlinks.com/TikTok",
   "changelog": {
