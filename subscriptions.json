@@ -36,6 +36,10 @@
           "expiry": "2028-01-01"
         }
       }
+    },
+    {
+      "uuid": "MN-66DW-43CJ-H994-S6R1-DGQ3",
+      "subscriptions": {}
     }
   ]
 }
